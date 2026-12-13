@@ -1,0 +1,23 @@
+# Command-line tools
+brew "cloc"
+brew "gh"
+brew "git"
+brew "go"
+brew "gradle"
+brew "maven"
+brew "anomalyco/tap/opencode-v2", trusted: true
+brew "rclone"
+brew "tree"
+brew "wrk"
+
+# Applications and runtimes
+cask "1password"
+cask "docker-desktop"
+cask "ghostty"
+cask "google-chrome"
+cask "google-drive"
+cask "jetbrains-toolbox"
+cask "keka"
+cask "temurin"
+cask "utm"
+cask "zed"
