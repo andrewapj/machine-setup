@@ -5,8 +5,17 @@ including `~/.zshrc`, are restored separately from Backblaze B2.
 
 ## Set up a Mac
 
-Install [Homebrew](https://brew.sh/) and follow its instructions to add `brew` to your `PATH`.
-Then clone the repository and run the installer:
+Install [Homebrew](https://brew.sh/) and follow the installer’s **Next steps** to add
+`brew` to your `PATH`.
+
+**Open a new terminal window** to load the updated `PATH`. In that window, run:
+
+```sh
+brew --version
+```
+
+Once you see the Homebrew version, clone the repository and run the installer
+in the same window:
 
 ```sh
 git clone https://github.com/andrewapj/machine-setup.git

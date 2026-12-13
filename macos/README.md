@@ -58,5 +58,5 @@ packages independently of scripts and skills:
 
 ```sh
 brew bundle check --file=macos/Brewfile
-brew bundle install --file=macos/Brewfile
+brew bundle install --verbose --file=macos/Brewfile
 ```

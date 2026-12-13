@@ -8,4 +8,4 @@ if ! command -v brew >/dev/null 2>&1; then
 fi
 
 echo "==> Installing macOS packages with Homebrew"
-brew bundle install --file="$macos_dir/Brewfile"
+brew bundle install --verbose --file="$macos_dir/Brewfile"
